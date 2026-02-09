@@ -1,0 +1,29 @@
+{
+  "name": "booking-service",
+  "version": "2.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "migrate": "node migrations/run.js",
+    "test": "jest --verbose --forceExit --detectOpenHandles"
+  },
+  "dependencies": {
+    "@apollo/server": "^4.11.0",
+    "axios": "^1.10.0",
+    "cors": "^2.8.5",
+    "date-fns-tz": "^3.2.0",
+    "dotenv": "^16.5.0",
+    "express": "^4.18.2",
+    "graphql": "^16.9.0",
+    "graphql-tag": "^2.12.6",
+    "jsonwebtoken": "^9.0.2",
+    "luxon": "^3.6.1",
+    "pg": "^8.13.0",
+    "sequelize": "^6.37.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.10"
+  }
+}
